@@ -76,14 +76,14 @@ const App = () => {
 
        
 
-        <Routes element={<Authguard token={token} />}>
+        <Route element={<Authguard token={token} />}>
           <Route path="/effect" element={<Effectt />} />
           <Route path="/make-request" element={<MakeRequest />} />
           <Route path="/contact"
 element={<Navigate to="/sp-contact" replace />} />
           <Route path="/formikk" element={<Formikk />} />
           <Route path="/profile/:username" element={<Profile />} />
-        </Routes>
+        </Route>
 
         <Route path="/dashboard" element={<ProtectedDashboard />} />
         <Route
